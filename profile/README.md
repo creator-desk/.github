@@ -1,6 +1,6 @@
 # Creator Desk
 
-Tools for running a creator's own channels from one computer: making the content, posting it, reading how it is received and answering the comments. They are command-line tools, one per platform, and a local web portal that brings their numbers together.
+Tools for running a creator's own channels from one computer: making the content, posting it, reading how it is received and answering the comments. They are command-line tools for the platforms, and a local web portal that brings their numbers together.
 
 | Repository | What it does |
 |---|---|
